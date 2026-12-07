@@ -31,13 +31,13 @@ bundle exec jekyll build  # verify build output in _site/
   - `404.md`, `offline.md` — error and offline pages (`indexing: false`, `sitemap: false`).
   - `examples.md` — showcase of supported Markdown and Liquid includes.
   - `matrix/index.html` — standalone HTML page (not Jekyll-templated).
-- **Config, templates & assets (protected by CODEOWNERS)**:
+- **Config, templates & assets**:
   - `_config.yml` — site metadata, `exclude:` list, `navigation_header`, `css_inline: true`.
   - `_layouts/` — `default.html`, `page.html`, `title.html`.
   - `_includes/` — `site-footer.html` (CZ/SK contact phones, email, social icons, partner logos), `nav-header.html`, and custom blocks (`instructor-item.html`, `qa_admonition.html`, `admonition.html`, `inverted_section.html`, `two_columns.html`, `three_columns.html`, `justified.html`, `figure.html`, `button.html`, `icon.html`, `map.html`, `video.html`).
   - `_sass/` — `_settings.scss` (colors, typography) and `_theme.scss` (layout & custom component styles).
   - `assets/` — `images/<page>/`, `logos/`, `scripts/main.js` (scroll `.top-bar`, title typing animation, `[data-qa-admonition]` accordion, `.instructor-item` click-to-flip), `styles.scss`.
-  - `.github/CODEOWNERS` — ownership rules (`* @mohwald`, `*.md` unowned).
+  - `.github/CODEOWNERS` — ownership rules (`* @mohwald` and `/.github/ @mohwald`, with Markdown, HTML, CSS/SCSS, and image/logo assets unowned).
 
 ## Content & Component Conventions
 
@@ -69,6 +69,6 @@ bundle exec jekyll build  # verify build output in _site/
 ## Git, PR & Multi-User Workflow
 
 - **Never commit, push, or force-push unless explicitly asked.** When helping resolve conflicts or rebase a branch, stop before committing/pushing so the user can review and push.
-- **CODEOWNERS boundary**: `.github/CODEOWNERS` leaves `*.md` unowned so team members can edit page copy via PR without code-owner review, while all non-`.md` files (`_config.yml`, `_includes/`, `_layouts/`, `_sass/`, `assets/`, `.github/`) require `@mohwald` approval. Keep pure content edits inside `*.md` files so collaborators don't hit unnecessary review gates.
+- **CODEOWNERS boundary**: `.github/CODEOWNERS` leaves content, templates, styles, and media (`*.md`, `*.html`, `*.css`, `*.scss`, image extensions, `/assets/images/`, `/assets/logos/`) unowned so team members can edit pages, footer contacts, styles, and photos via PR without code-owner review. Config, scripts, and repo files (`_config.yml`, `CNAME`, `Gemfile`, `*.gemspec`, `assets/scripts/`, `assets/*.json`, `/.github/`) still require `@mohwald` approval.
 - **Branch & PR conventions**: Create topic branches (`feat/...`, `fix/...`), write short imperative commit messages, and merge via PR to `main`.
 - **Collaborator PR branches**: Always check out a local tracking branch (`git switch <branch>`) instead of working on a detached HEAD (`git checkout origin/<branch>`). When rebasing a collaborator branch onto `main`, verify that concurrent additions on `main` (e.g., new `navigation_header` entries in `_config.yml` or recent page links) are preserved.

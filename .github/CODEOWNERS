@@ -1,2 +1,18 @@
 * @mohwald
+
+# Content, templates, styles, and media editable without code-owner review
 *.md
+*.html
+*.css
+*.scss
+*.svg
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+/assets/images/
+/assets/logos/
+
+# Always protect repository configuration
+/.github/ @mohwald

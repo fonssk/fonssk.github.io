@@ -16,16 +16,6 @@ feature_image: "/assets/images/tim/cover.jpg"
     #kreativnokaždýměsícjinak" %}
 
   {% include instructor-item.html
-    image="/assets/images/tim/albert.jpg"
-    name="Albert"
-    description="Zkoumá svět nejen svýma programátorskýma očima, ale dokáže vidět krásu ve věcech, ve kterých by to jen tak někoho nenapadlo. Albertovou doménou je vyhledávání skvělých kavárenských podniků i v místech, kde žádnou takovou očekávat nejde. Nad jeho kulinářstvím lze jen smeknout. Vždy se vyplatí počkat si, co nakonec řekne, protože to stojí za to.
-    ====
-    #startuplife
-    #shagadellic
-    #naseverunejlíp
-    #😆" %}
-
-  {% include instructor-item.html
     image="/assets/images/tim/ana.jpg"
     name="Áňa"
     description="Preferencie má Áňa jasné – keď stavba, tak betón, keď káva, tak s mliekom. Má ráda minimalismus (nejen v psaní medailonků) a brutalismus v architektuře. To co říká dává smysl, a když ne, tak je to alespoň dobrý vtip.
@@ -35,17 +25,6 @@ feature_image: "/assets/images/tim/cover.jpg"
     #redisnewblack
     #EDChřebík
     #babyboss" %}
-
-  {% include instructor-item.html
-    image="/assets/images/tim/andrej.jpg"
-    name="Andrej"
-    description="Alias „Krtek“, práve vyskytujúci sa v Žiline dušou i telom. Vo svojom voľnom čase stíha skautovať, stretávať sa s mladými na univerzite a popritom fušovať do volejbalu, plávania a turistiky. Kávičkár telom i dušou, ktorý neváha zbaliť si ruksak a vyraziť do sveta. Jeho krédom je byť priateľom a človekom pre ľudí bez ohľadu na okolnosti.
-    ====
-    #scoutlife
-    #volleyballlover
-    #coffeeinmyveins
-    #friendnomatterwhat
-    #nedeľnánedeľalover" %}
 
   {% include instructor-item.html
     image="/assets/images/tim/brepta.jpg"
@@ -71,35 +50,14 @@ feature_image: "/assets/images/tim/cover.jpg"
     #matematikajeproobránce" %}
 
   {% include instructor-item.html
-    image="/assets/images/tim/hamlet.jpg"
-    name="Hamlet"
-    description="V práci se vyžívá v přemlouvání obdélníčků, koleček a dalších roztodivných tvarů do takových podob aby se z toho člověk/uživatel nezbláznil a ve skautském světě ho zase, krom občasného instruktorování, můžete potkat jak se snaží udržet pohromadě (a občas i někam dál posouvat) své středisko. Ve volném čase ho pak najdete často se psem v přírodě nebo u čtení (či hraní) nějaké hlubokomyslné fantasy.
-    ====
-    #fedeveloper
-    #horytojemoje
-    #kytarazpevleci
-    #volejbalkdyztojde" %}
-
-  {% include instructor-item.html
     image="/assets/images/tim/kata.jpg"
     name="Káťa"
     description="Nejčastěji ji lze zastihnout, jak zasněně čučí na nebe a sní. Má nohy toulavý a její touha po poznání ji zavedla už do různých koutů světa. Je hudebníkem srdcem i duší, zarytým filmofilem i budoucím spisovatelem (i když momentálně studuje fyziku). Životní vášeň nalezla ve vytrvalosti, ráda běhá, běžkuje, boulderuje i pilotuje letadla. Večery tráví dlouhými rozhovory, ideálně s půllitrem dobrého chmelu v ruce.
     ====
     #hodněsnů
-    #východyslunce
+    #vychodyslunce
     #higgsuvboson
     #orlickyhory" %}
-
-  {% include instructor-item.html
-    image="/assets/images/tim/maria.jpg"
-    name="Mária"
-    description="Odvieva sa medzi Českom a Slovenskom. Aktuálne kotví v Prahe na doktoráte z didaktiky dejepisu a venuje sa historickým výročiam. Keďže práca šľachtí, pracuje popri tom v asistencii, kde pomáha ľuďom s telesným postihnutím. Aktívna milovníčka behu, lezenia a squashu. Pasívna milovníčka hokeja, biatlonu a šípok.
-    ====
-    #fonsboss
-    #jedenmaratónnestačí
-    #vršovicelife
-    #veľakníhmálopoličiek
-    #extrovertnýintrovert"%}
 
   {% include instructor-item.html
     image="/assets/images/tim/masa.jpg"

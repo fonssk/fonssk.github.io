@@ -21,16 +21,16 @@ Prihlás sa a poď do toho s nami!
 
 {% capture inverted_content %}
 
-## Aktuálny ročník 2026
+## Aktuálny ročník 2027
 
 Kurz sa skladá z dvoch neoddeliteľných častí:
 
-1. 10 dní v lete na Slovensku 14. – 23. 8. 2026
-2. jesenné stretnutie 9. – 11. 10. 2026
+1. 10 dní v lete na Slovensku 13. – 22. 8. 2027
+2. jesenné stretnutie 8. – 10. 10. 2027
 
-Cena kurzu je 180€ / 4 500Kč pre registrovaných členov Junáka/SLSK, pre ostatných 270€ / 6 750Kč (rozdiel tvorí dotácia, ktorú dostávame od skautských organízácií na podporu vzdelávania svojich členov).
+Cena kurzu v roce 2026 byla 180€ / 4 500Kč pre registrovaných členov Junáka/SLSK, pre ostatných 270€ / 6 750Kč (rozdiel tvorí dotácia, ktorú dostávame od skautských organízácií na podporu vzdelávania svojich členov). Cena kurzu v roce 2027 bude upřesněna.
 
-Registrácia je otvorená. [Prihlás sa](https://forms.gle/erFdb7vH8Prza9VL9).
+Registrácia sa otvára 1. 2. 2027.
 
 {% endcapture %}
 {% include inverted_section.html content=inverted_content %}
